@@ -1,0 +1,20 @@
+Card ID: T-01 – Restaurant Owner
+
+To Do: Manage restaurant activities and food orders.
+
+I Want: Manage my restaurant profile, menu items, incoming orders, and sales information.
+
+So That: I can operate my restaurant efficiently through the system.
+
+Acceptance Criteria:
+
+1. Restaurant owners can register and log in to their accounts.
+2. Restaurant owners can update their restaurant profile and submit required documents for admin approval.
+3. Restaurant owners can add, edit, and delete menu items.
+4. Restaurant owners can set food prices and promotional discounts.
+5. Restaurant owners can accept or reject incoming orders.
+6. Restaurant owners can update order status from Preparing to Ready.
+7. Restaurant owners can mark food items as Available or Sold Out.
+8. Restaurant owners can view earnings and payment history.
+9. Restaurant owners can view customer reviews and reply to reviews.
+10. Restaurant owners can view daily, weekly, and monthly sales reports.
